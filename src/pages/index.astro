@@ -1,17 +1,281 @@
 ---
-
+import BaseLayout from "../layouts/BaseLayout.astro";
+import WhatsAppButton from "../components/WhatsAppButton.astro";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout
+  title="Bio-Waste | Gestionarea deșeurilor medicale și biologice"
+  description="Soluții pentru colectarea, transportul și gestionarea deșeurilor medicale și biologice."
+>
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="container hero-grid">
+
+      <div class="hero-content">
+
+        <div class="eyebrow">
+          Încredere și siguranță pentru viață
+        </div>
+
+        <h1>
+          Gestionăm responsabil
+          <span>deșeurile medicale</span>
+          și biologice.
+        </h1>
+
+        <p class="hero-description">
+          Soluții complete pentru colectarea, transportul și
+          eliminarea deșeurilor, în conformitate cu legislația
+          aplicabilă și cerințele fiecărui client.
+        </p>
+
+        <div class="hero-actions">
+
+          <WhatsAppButton
+            text="Solicită ofertă pe WhatsApp"
+            message="Buna ziua! Doresc sa solicit o oferta pentru serviciile Bio-Waste."
+          />
+
+          <a
+            href="/servicii"
+            class="button button-secondary"
+          >
+            Vezi serviciile →
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="hero-image-wrapper">
+
+        <img
+          src="/images/home-hero.webp"
+          alt="Servicii de gestionare a deșeurilor medicale"
+          class="hero-image"
+        />
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SERVICES -->
+
+  <section class="section services-preview">
+
+    <div class="container">
+
+      <div class="section-heading">
+        <span class="section-label">Serviciile noastre</span>
+
+        <h2>
+          Soluții complete pentru gestionarea deșeurilor
+        </h2>
+      </div>
+
+
+      <div class="cards-grid three-columns">
+
+        <article class="service-card">
+
+          <div class="card-icon">
+            ♻
+          </div>
+
+          <h3>Colectare</h3>
+
+          <p>
+            Preluare sigură a deșeurilor direct de la generator.
+          </p>
+
+          <a href="/servicii">
+            Află mai multe →
+          </a>
+
+        </article>
+
+
+        <article class="service-card">
+
+          <div class="card-icon">
+            ◇
+          </div>
+
+          <h3>Transport</h3>
+
+          <p>
+            Transport autorizat și trasabil, adaptat fiecărei
+            solicitări.
+          </p>
+
+          <a href="/servicii">
+            Află mai multe →
+          </a>
+
+        </article>
+
+
+        <article class="service-card">
+
+          <div class="card-icon">
+            ✓
+          </div>
+
+          <h3>Eliminare</h3>
+
+          <p>
+            Gestionare conformă și documentată până la
+            eliminarea finală.
+          </p>
+
+          <a href="/servicii">
+            Află mai multe →
+          </a>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- WHY US -->
+
+  <section class="section why-section">
+
+    <div class="container">
+
+      <div class="section-heading">
+        <span class="section-label">De ce Bio-Waste</span>
+
+        <h2>
+          Siguranță, transparență și răspuns rapid.
+        </h2>
+      </div>
+
+
+      <div class="benefits-grid">
+
+        <article class="benefit">
+
+          <div class="benefit-icon">
+            ✓
+          </div>
+
+          <div>
+            <h3>Conformitate</h3>
+
+            <p>
+              Respectăm cerințele și legislația aplicabilă
+              activității noastre.
+            </p>
+          </div>
+
+        </article>
+
+
+        <article class="benefit">
+
+          <div class="benefit-icon">
+            ◎
+          </div>
+
+          <div>
+            <h3>Trasabilitate</h3>
+
+            <p>
+              Urmărirea și documentarea procesului de gestionare
+              a deșeurilor.
+            </p>
+          </div>
+
+        </article>
+
+
+        <article class="benefit">
+
+          <div class="benefit-icon">
+            ⚡
+          </div>
+
+          <div>
+            <h3>Răspuns rapid</h3>
+
+            <p>
+              Comunicare directă și soluții adaptate
+              cerințelor fiecărui client.
+            </p>
+          </div>
+
+        </article>
+
+
+        <article class="benefit">
+
+          <div class="benefit-icon">
+            ◇
+          </div>
+
+          <div>
+            <h3>Responsabilitate</h3>
+
+            <p>
+              Abordare responsabilă față de oameni,
+              comunitate și mediu.
+            </p>
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CTA -->
+
+  <section class="section">
+
+    <div class="container">
+
+      <div class="cta-banner">
+
+        <div>
+
+          <span class="section-label">
+            Solicită o ofertă
+          </span>
+
+          <h2>
+            Ai nevoie de o soluție potrivită?
+          </h2>
+
+          <p>
+            Trimite-ne cerințele tale și revenim cu informațiile
+            necesare.
+          </p>
+
+        </div>
+
+        <WhatsAppButton
+          text="Scrie-ne pe WhatsApp"
+          message="Buna ziua! Doresc sa discut despre o oferta Bio-Waste."
+        />
+
+      </div>
+
+    </div>
+
+  </section>
+
+</BaseLayout>

@@ -1,0 +1,71 @@
+---
+const currentPath = Astro.url.pathname;
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a href="/" class="brand">
+      <img
+        src="/images/logo.png"
+        alt="Bio-Waste"
+        class="brand-logo"
+      />
+    </a>
+
+    <nav class="desktop-nav" aria-label="Navigație principală">
+
+      <a
+        href="/"
+        class:list={[
+          "nav-link",
+          currentPath === "/" && "active"
+        ]}
+      >
+        Acasă
+      </a>
+
+      <a
+        href="/servicii"
+        class:list={[
+          "nav-link",
+          currentPath.startsWith("/servicii") && "active"
+        ]}
+      >
+        Servicii
+      </a>
+
+      <a
+        href="/despre-noi"
+        class:list={[
+          "nav-link",
+          currentPath.startsWith("/despre-noi") && "active"
+        ]}
+      >
+        Despre noi
+      </a>
+
+      <a
+        href="/contact"
+        class:list={[
+          "nav-link",
+          currentPath.startsWith("/contact") && "active"
+        ]}
+      >
+        Contact
+      </a>
+
+    </nav>
+
+    <a
+      class="header-whatsapp"
+      href="https://wa.me/40723123456?text=Buna%20ziua%21%20Doresc%20sa%20solicit%20o%20oferta."
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <span class="whatsapp-icon">●</span>
+      Scrie-ne pe WhatsApp
+    </a>
+
+  </div>
+</header>

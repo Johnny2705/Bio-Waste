@@ -1,0 +1,27 @@
+---
+const {
+  text = "Solicită ofertă pe WhatsApp",
+  message = "Buna ziua! Doresc sa solicit o oferta.",
+  variant = "primary"
+} = Astro.props;
+
+const phone = "40723123456";
+
+const url =
+  `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+---
+
+<a
+  href={url}
+  target="_blank"
+  rel="noopener noreferrer"
+  class:list={[
+    "button",
+    variant === "secondary"
+      ? "button-secondary"
+      : "button-primary"
+  ]}
+>
+  <span class="button-whatsapp-icon">●</span>
+  {text}
+</a>

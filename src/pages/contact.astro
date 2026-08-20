@@ -1,0 +1,176 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import WhatsAppButton from "../components/WhatsAppButton.astro";
+---
+
+<BaseLayout
+  title="Contact | Bio-Waste"
+  description="Contactează Bio-Waste pentru informații și solicitări de ofertă."
+>
+
+  <section class="contact-hero">
+
+    <div class="container page-hero-grid">
+
+      <div>
+
+        <span class="section-label">
+          Contact
+        </span>
+
+        <h1>
+          Hai să discutăm.
+        </h1>
+
+        <p>
+          Spune-ne pe scurt cerințele tale, iar noi revenim
+          cu informațiile necesare și o soluție potrivită.
+        </p>
+
+        <WhatsAppButton
+          text="Solicită ofertă pe WhatsApp"
+          message="Buna ziua! Doresc sa solicit o oferta Bio-Waste."
+        />
+
+      </div>
+
+
+      <img
+        src="/images/contact-hero.webp"
+        alt="Contact Bio-Waste"
+        class="page-hero-image"
+      />
+
+    </div>
+
+  </section>
+
+
+  <section class="section">
+
+    <div class="container contact-grid">
+
+      <div class="contact-info-card">
+
+        <h2>
+          Date de contact
+        </h2>
+
+
+        <a
+          href="tel:+40723123456"
+          class="contact-item"
+        >
+          <div class="contact-item-icon">
+            ☎
+          </div>
+
+          <div>
+            <span>Telefon</span>
+            <strong>0723 123 456</strong>
+          </div>
+        </a>
+
+
+        <a
+          href="mailto:office@biowaste.ro"
+          class="contact-item"
+        >
+          <div class="contact-item-icon">
+            ✉
+          </div>
+
+          <div>
+            <span>Email</span>
+            <strong>office@biowaste.ro</strong>
+          </div>
+        </a>
+
+
+        <div class="contact-item">
+
+          <div class="contact-item-icon">
+            ●
+          </div>
+
+          <div>
+            <span>Locație</span>
+            <strong>București, România</strong>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <div class="quote-card">
+
+        <span class="section-label">
+          Solicitare ofertă
+        </span>
+
+        <h2>
+          Ce informații ne poți trimite?
+        </h2>
+
+
+        <div class="quote-step">
+
+          <span>01</span>
+
+          <div>
+            <h3>Tipul de deșeu</h3>
+
+            <p>
+              Spune-ne ce tip sau categorie de deșeu
+              trebuie gestionată.
+            </p>
+          </div>
+
+        </div>
+
+
+        <div class="quote-step">
+
+          <span>02</span>
+
+          <div>
+            <h3>Cantitatea aproximativă</h3>
+
+            <p>
+              O estimare ne ajută să îți propunem
+              soluția potrivită.
+            </p>
+          </div>
+
+        </div>
+
+
+        <div class="quote-step">
+
+          <span>03</span>
+
+          <div>
+            <h3>Frecvența colectării</h3>
+
+            <p>
+              Poate fi o solicitare punctuală sau
+              un serviciu recurent.
+            </p>
+          </div>
+
+        </div>
+
+
+        <WhatsAppButton
+          text="Trimite solicitarea"
+          message="Buna ziua! Doresc o oferta.%0A%0ATip deseu:%0ACantitate aproximativa:%0AFrecventa colectarii:"
+        />
+
+      </div>
+
+    </div>
+
+  </section>
+
+</BaseLayout>
