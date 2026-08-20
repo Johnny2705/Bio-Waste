@@ -1,6 +1,8 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import WhatsAppButton from "../components/WhatsAppButton.astro";
+
+const base = import.meta.env.BASE_URL;
 ---
 
 <BaseLayout
@@ -37,7 +39,7 @@ import WhatsAppButton from "../components/WhatsAppButton.astro";
 
 
       <img
-        src="/images/services-hero.webp"
+        src={`${base}images/services-hero.webp`}
         alt="Servicii Bio-Waste"
         class="page-hero-image"
       />

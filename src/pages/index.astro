@@ -1,6 +1,8 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import WhatsAppButton from "../components/WhatsAppButton.astro";
+
+const base = import.meta.env.BASE_URL;
 ---
 
 <BaseLayout
@@ -53,7 +55,7 @@ import WhatsAppButton from "../components/WhatsAppButton.astro";
       <div class="hero-image-wrapper">
 
         <img
-          src="/images/home-hero.webp"
+          src={`${base}images/home-hero.webp`}
           alt="Servicii de gestionare a deșeurilor medicale"
           class="hero-image"
         />
@@ -94,7 +96,7 @@ import WhatsAppButton from "../components/WhatsAppButton.astro";
             Preluare sigură a deșeurilor direct de la generator.
           </p>
 
-          <a href="/servicii">
+          <a href={`${base}servicii`}>
             Află mai multe →
           </a>
 

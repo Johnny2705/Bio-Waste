@@ -1,10 +1,14 @@
+---
+const base = import.meta.env.BASE_URL;
+---
+
 <footer class="site-footer">
 
   <div class="container footer-main">
 
     <div class="footer-brand">
       <img
-        src="/images/logo.png"
+        src={`${base}images/logo.png`}
         alt="Bio-Waste"
         class="footer-logo"
       />
@@ -30,11 +34,11 @@
     </div>
 
     <div class="footer-links">
-      <a href="/politica-de-confidentialitate">
+      <a href={`${base}politica-de-confidentialitate`}>
         Politica de confidențialitate
       </a>
 
-      <a href="/termeni-si-conditii">
+      <a href={`${base}termeni-si-conditii`}>
         Termeni și condiții
       </a>
     </div>

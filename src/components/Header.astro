@@ -1,13 +1,20 @@
 ---
-const currentPath = Astro.url.pathname;
+const base = import.meta.env.BASE_URL;
+
+const basePath = base.endsWith("/")
+  ? base.slice(0, -1)
+  : base;
+
+const currentPath =
+  Astro.url.pathname.replace(basePath, "") || "/";
 ---
 
 <header class="site-header">
   <div class="container header-inner">
 
-    <a href="/" class="brand">
+    <a href={base} class="brand">
       <img
-        src="/images/logo.png"
+        src={`${base}images/logo.png`}
         alt="Bio-Waste"
         class="brand-logo"
       />
@@ -16,7 +23,7 @@ const currentPath = Astro.url.pathname;
     <nav class="desktop-nav" aria-label="Navigație principală">
 
       <a
-        href="/"
+        href={base}
         class:list={[
           "nav-link",
           currentPath === "/" && "active"
@@ -26,7 +33,7 @@ const currentPath = Astro.url.pathname;
       </a>
 
       <a
-        href="/servicii"
+        href={`${base}servicii`}
         class:list={[
           "nav-link",
           currentPath.startsWith("/servicii") && "active"
@@ -36,7 +43,7 @@ const currentPath = Astro.url.pathname;
       </a>
 
       <a
-        href="/despre-noi"
+        href={`${base}despre-noi`}
         class:list={[
           "nav-link",
           currentPath.startsWith("/despre-noi") && "active"
@@ -46,7 +53,7 @@ const currentPath = Astro.url.pathname;
       </a>
 
       <a
-        href="/contact"
+        href={`${base}contact`}
         class:list={[
           "nav-link",
           currentPath.startsWith("/contact") && "active"
