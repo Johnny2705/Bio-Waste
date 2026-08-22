@@ -45,8 +45,8 @@ const base = rawBase.endsWith("/")
             message="Buna ziua! Doresc sa solicit o oferta pentru serviciile Bio-Waste."
           />
 
-          <a
-            href="/servicii"
+          <a 
+            href={`${base}servicii`}
             class="button button-secondary"
           >
             Vezi serviciile →
@@ -90,7 +90,7 @@ const base = rawBase.endsWith("/")
       </div>
 
 
-      <div class="cards-grid three-columns">
+      <div class="cards-grid four-columns">
 
         <article class="service-card">
 
@@ -124,7 +124,7 @@ const base = rawBase.endsWith("/")
             solicitări.
           </p>
 
-          <a href="/servicii">
+          <a href={`${base}servicii`}>
             Află mai multe →
           </a>
 
@@ -144,15 +144,49 @@ const base = rawBase.endsWith("/")
             eliminarea finală.
           </p>
 
-          <a href="/servicii">
+          <a href={`${base}servicii`}>
+            Află mai multe →
+          </a>
+
+        </article>
+
+
+        <article class="service-card">
+
+          <div class="card-icon">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+              <path d="m3.3 7 8.7 5 8.7-5" />
+              <path d="M12 22V12" />
+            </svg>
+          </div>
+
+          <h3>Ambalaje</h3>
+
+          <p>
+            Ambalaje și recipiente pentru colectarea în siguranță
+            a deșeurilor medicale.
+          </p>
+
+          <a href={`${base}servicii`}>
             Află mai multe →
           </a>
 
         </article>
 
       </div>
-
-    </div>
+    
+</div>
 
   </section>
 
