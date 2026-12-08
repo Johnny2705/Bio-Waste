@@ -1,3 +1,4 @@
+
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import WhatsAppButton from "../components/WhatsAppButton.astro";
@@ -11,7 +12,7 @@ const base = rawBase.endsWith("/")
 
 <BaseLayout
   title="Bio-Waste | Gestionarea deșeurilor medicale și biologice"
-  description="Soluții pentru colectarea, transportul și gestionarea deșeurilor medicale și biologice."
+  description="Bio-Waste oferă servicii de colectare, transport și gestionare a deșeurilor medicale și biologice, precum și ambalaje omologate UN/ADR."
 >
 
   <!-- HERO -->
@@ -45,7 +46,7 @@ const base = rawBase.endsWith("/")
             message="Buna ziua! Doresc sa solicit o oferta pentru serviciile Bio-Waste."
           />
 
-          <a 
+          <a
             href={`${base}servicii`}
             class="button button-secondary"
           >
@@ -140,8 +141,9 @@ const base = rawBase.endsWith("/")
           <h3>Eliminare</h3>
 
           <p>
-            Gestionare conformă și documentată până la
-            eliminarea finală.
+            Eliminarea deșeurilor prin parteneri autorizați,
+            în conformitate cu legislația și în condiții
+            de siguranță.
           </p>
 
           <a href={`${base}servicii`}>
@@ -171,11 +173,12 @@ const base = rawBase.endsWith("/")
             </svg>
           </div>
 
-          <h3>Ambalaje</h3>
+          <h3>Ambalaje omologate UN/ADR</h3>
 
           <p>
-            Ambalaje și recipiente pentru colectarea în siguranță
-            a deșeurilor medicale.
+            Saci, cutii și recipiente omologate UN/ADR
+            pentru colectarea și transportul în siguranță
+            al deșeurilor medicale.
           </p>
 
           <a href={`${base}servicii`}>
@@ -185,8 +188,8 @@ const base = rawBase.endsWith("/")
         </article>
 
       </div>
-    
-</div>
+
+    </div>
 
   </section>
 

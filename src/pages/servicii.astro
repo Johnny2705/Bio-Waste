@@ -1,3 +1,4 @@
+
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import WhatsAppButton from "../components/WhatsAppButton.astro";
@@ -10,9 +11,11 @@ const base = rawBase.endsWith("/")
 ---
 
 <BaseLayout
-  title="Servicii | Bio-Waste"
-  description="Descoperă serviciile Bio-Waste pentru colectarea, transportul și gestionarea deșeurilor medicale și biologice."
+  title="Colectare și transport deșeuri medicale | Bio-Waste"
+  description="Servicii de colectare și transport deșeuri medicale pentru cabinete stomatologice, clinici, laboratoare, farmacii și saloane. Ambalaje omologate UN/ADR."
 >
+
+  <!-- HERO -->
 
   <section class="page-hero">
 
@@ -56,6 +59,8 @@ const base = rawBase.endsWith("/")
 
   </section>
 
+
+  <!-- SERVICES -->
 
   <section class="section">
 
@@ -117,14 +122,15 @@ const base = rawBase.endsWith("/")
           <h2>Eliminare</h2>
 
           <p>
-            Gestionăm fluxul deșeurilor până la tratarea
-            și eliminarea acestora.
+            Asigurăm eliminarea deșeurilor medicale
+            prin intermediul partenerilor autorizați,
+            cu respectarea legislației în vigoare.
           </p>
 
           <ul>
-            <li>Gestionarea fluxului</li>
-            <li>Eliminare prin soluții autorizate</li>
-            <li>Proces documentat</li>
+            <li>Parteneri autorizați</li>
+            <li>Gestionare conform legislației</li>
+            <li>Eliminare în condiții de siguranță</li>
           </ul>
 
         </article>
@@ -150,17 +156,18 @@ const base = rawBase.endsWith("/")
             </svg>
           </div>
 
-          <h2>Ambalaje</h2>
+          <h2>Ambalaje omologate UN/ADR</h2>
 
           <p>
-            Furnizăm ambalaje și recipiente destinate colectării
-            în siguranță a deșeurilor medicale.
+            Furnizăm ambalaje și recipiente omologate
+            UN/ADR, destinate colectării și transportului
+            în siguranță al deșeurilor medicale.
           </p>
 
           <ul>
-            <li>Recipiente pentru înțepător-tăietoare</li>
-            <li>Cutii pentru deșeuri medicale</li>
-            <li>Saci și accesorii pentru colectare</li>
+            <li>Saci galbeni pentru deșeuri medicale</li>
+            <li>Cutii galbene din carton pentru deșeuri medicale</li>
+            <li>Recipiente pentru ace și obiecte înțepătoare-tăietoare</li>
           </ul>
 
         </article>
@@ -171,6 +178,83 @@ const base = rawBase.endsWith("/")
 
   </section>
 
+
+  <!-- CLIENT TYPES -->
+
+  <section class="section client-types-section">
+
+    <div class="container">
+
+      <div class="section-heading client-types-heading">
+
+        <span class="section-label">
+          Domenii de activitate
+        </span>
+
+        <h2>
+          Cui ne adresăm
+        </h2>
+
+        <p>
+          Oferim servicii pentru o gamă variată de unități
+          și profesioniști din domeniul medical și conex,
+          adaptând soluțiile de colectare și transport
+          la specificul activității fiecărui client.
+        </p>
+
+      </div>
+
+
+      <ul class="client-types-grid">
+
+        <li class="detailed-card client-type-card">
+          Cabinete stomatologice
+        </li>
+
+        <li class="detailed-card client-type-card">
+          Clinici și cabinete medicale
+        </li>
+
+        <li class="detailed-card client-type-card">
+          Laboratoare de analize medicale
+        </li>
+
+        <li class="detailed-card client-type-card">
+          Saloane de tatuaje și piercing
+        </li>
+
+        <li class="detailed-card client-type-card">
+          Cosmetică și estetică
+        </li>
+
+        <li class="detailed-card client-type-card">
+          Centre de recuperare și fizioterapie
+        </li>
+
+        <li class="detailed-card client-type-card">
+          Policlinici
+        </li>
+
+        <li class="detailed-card client-type-card">
+          Cabinete de medicină de familie
+        </li>
+
+        <li class="detailed-card client-type-card">
+          Farmacii
+        </li>
+
+        <li class="detailed-card client-type-card">
+          Saloane de coafor și frizerii
+        </li>
+
+      </ul>
+
+    </div>
+
+  </section>
+
+
+  <!-- CTA -->
 
   <section class="section">
 
@@ -202,3 +286,87 @@ const base = rawBase.endsWith("/")
   </section>
 
 </BaseLayout>
+
+
+<style>
+
+  /* CLIENT TYPES SECTION */
+
+  .client-types-section {
+    padding-top: 32px;
+  }
+
+  .client-types-heading {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 36px;
+  }
+
+  .client-types-heading p {
+    margin-top: 16px;
+    line-height: 1.7;
+  }
+
+  .client-types-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .client-type-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-width: 0;
+    min-height: 110px;
+    padding: 20px 16px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+  }
+
+
+  /* TABLET */
+
+  @media (max-width: 1024px) {
+
+    .client-types-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+  }
+
+
+  /* MOBILE */
+
+  @media (max-width: 768px) {
+
+    .client-types-section {
+      padding-top: 16px;
+    }
+
+    .client-types-heading {
+      margin-bottom: 24px;
+    }
+
+    .client-types-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .client-type-card {
+      min-height: 100px;
+      padding: 16px 12px;
+      font-size: 14px;
+    }
+
+  }
+
+</style>
