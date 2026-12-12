@@ -54,6 +54,10 @@ const base = rawBase.endsWith("/")
 
   </div>
 
+  <div class="container company-details">
+    BIOWASTE S.R.L. | CUI: 55427166 | Reg. Com.: J2026049863004
+  </div>
+
   <div class="container ai-disclaimer">
     <span class="info-icon">i</span>
 
@@ -61,44 +65,27 @@ const base = rawBase.endsWith("/")
     utilizate în scop de prezentare.
   </div>
 
-  <div class="footer-bottom">
-    <div class="container">
-
-      <p class="company-details">
-        BIOWASTE S.R.L. | CUI: 55427166 | Reg. Com.: J2026049863004
-      </p>
-
-      <p>
+    <div class="footer-bottom">
+      <div class="container">
         © {new Date().getFullYear()} BioWaste. Toate drepturile rezervate.
-      </p>
-
-    </div>
+      </div>
   </div>
 
 </footer>
 
 <style>
-  .footer-bottom .container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
-  }
-
-  .footer-bottom p {
-    margin: 0;
-    text-align: center;
-  }
-
   .company-details {
-    font-size: 13px;
+    font-size: 14px;
     line-height: 1.6;
+    text-align: center;
+    padding-top: 16px;
+    padding-bottom: 16px;
   }
 
   @media (max-width: 768px) {
     .company-details {
       font-size: 12px;
-      padding: 0 10px;
+      overflow-wrap: anywhere;
     }
   }
 </style>
