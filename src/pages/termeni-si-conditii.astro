@@ -1,0 +1,129 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Termeni și condiții | BioWaste"
+  description="Consultă termenii și condițiile de utilizare a website-ului BioWaste."
+>
+  <section class="legal-page">
+    <div class="container legal-content">
+      <span class="section-label">Informații legale</span>
+      <h1>Termeni și condiții</h1>
+      <p class="legal-updated">Ultima actualizare: Decembrie 2026</p>
+
+      <section class="legal-section">
+        <h2>1. Datele de identificare ale societății</h2>
+
+        <p>Website-ul <a href="https://www.biowaste.ro">www.biowaste.ro</a> este administrat de BIOWASTE S.R.L., persoană juridică română cu sediul social în Mun. București, Sector 5, Str. Cpt. Valdemar Lăscărescu nr. 5, înregistrată la Oficiul Registrului Comerțului sub nr. J2026049863004, Cod Unic de Înregistrare 55427166, telefon <a href="tel:+40777205205">0777 205 205</a>, e-mail <a href="mailto:colectare@biowaste.ro">colectare@biowaste.ro</a>.</p>
+      </section>
+
+      <section class="legal-section">
+        <h2>2. Scopul website-ului</h2>
+
+        <p>Acest website are rol de prezentare a serviciilor de colectare, transport și eliminare finală a deșeurilor medicale și biologice, precum și de furnizare a ambalajelor omologate UN/ADR. Informațiile afișate au caracter informativ și nu constituie o ofertă contractuală fermă.</p>
+      </section>
+
+      <section class="legal-section">
+        <h2>3. Solicitarea ofertelor și încheierea contractelor</h2>
+
+        <ul>
+          <li>Orice solicitare transmisă prin formularul de contact, e-mail, telefon sau WhatsApp reprezintă o cerere de ofertă.</li>
+          <li>Oferta comercială personalizată se stabilește în funcție de categoria deșeurilor generate, cantitatea estimată, punctele de lucru și frecvența colectării.</li>
+          <li>Prestarea efectivă a serviciilor se realizează exclusiv în baza unui Contract de Prestări Servicii semnat de ambele părți și cu respectarea legislației aplicabile (inclusiv Ordinul MS nr. 1226/2012 și HG nr. 1061/2008).</li>
+        </ul>
+      </section>
+
+      <section class="legal-section">
+        <h2>4. Drepturi de proprietate intelectuală</h2>
+
+        <p>Întregul conținut al acestui site (logo-ul BioWaste, texte, structură grafică, elemente vizuale) este proprietatea BIOWASTE S.R.L. și este protejat de legislația privind drepturile de autor. Copierea, distribuirea sau utilizarea fără acordul scris al societății este interzisă. Imaginile afișate pe site au caracter ilustrativ și de prezentare.</p>
+      </section>
+
+      <section class="legal-section">
+        <h2>5. Limitarea răspunderii</h2>
+
+        <p>BIOWASTE S.R.L. depune toate eforturile pentru a menține informațiile de pe site actualizate și corecte, însă nu își asumă răspunderea pentru eventuale erori de afișare sau întreruperi temporare ale funcționării platformei. Website-ul poate conține link-uri către servicii externe (ex. WhatsApp), a căror utilizare se supune termenilor respectivilor furnizori.</p>
+      </section>
+
+      <section class="legal-section">
+        <h2>6. Legea aplicabilă</h2>
+
+        <p>Prezentul document este guvernat de legislația din România. Eventualele litigii se vor soluționa pe cale amiabilă, iar în caz de dezacord, de către instanțele judecătorești competente din București.</p>
+      </section>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .legal-page {
+    padding: clamp(40px, 7vw, 80px) 0;
+  }
+
+  .legal-content {
+    max-width: 900px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .legal-content h1 {
+    margin: 0 0 14px;
+    color: var(--red);
+    font-size: clamp(2rem, 5vw, 3.8rem);
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+  }
+
+  .legal-updated {
+    margin: 0 0 30px;
+    color: var(--text-light);
+    font-size: 0.9rem;
+  }
+
+  .legal-section {
+    margin-top: 32px;
+  }
+
+  .legal-section h2 {
+    margin: 0 0 12px;
+    color: var(--red);
+    font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+    line-height: 1.3;
+  }
+
+  .legal-content p,
+  .legal-content li {
+    color: var(--text-light);
+    line-height: 1.75;
+  }
+
+  .legal-content p {
+    margin: 0 0 14px;
+  }
+
+  .legal-content .legal-updated {
+    margin-bottom: 30px;
+  }
+
+  .legal-content ul {
+    margin: 0 0 14px;
+    padding-inline-start: 1.4rem;
+    list-style: disc;
+  }
+
+  .legal-content li {
+    margin-bottom: 8px;
+  }
+
+  .legal-content a {
+    color: var(--red);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  @media (max-width: 760px) {
+    .legal-section {
+      margin-top: 26px;
+    }
+  }
+</style>
