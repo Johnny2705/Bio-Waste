@@ -296,13 +296,8 @@ textarea {
 
 .hero-grid {
   display: grid;
-
-  grid-template-columns:
-    1.05fr
-    1fr;
-
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
   align-items: center;
-
   gap: 70px;
 }
 
@@ -361,6 +356,8 @@ textarea {
 
 .hero-image-wrapper {
   position: relative;
+  width: 100%;
+  min-width: 0;
 }
 
 .hero-image-wrapper::before {
@@ -382,14 +379,13 @@ textarea {
 }
 
 .hero-image {
+  display: block;
   width: 100%;
-
-  aspect-ratio: 1.12;
-
-  object-fit: cover;
-
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
   border-radius: var(--radius-lg);
-
   box-shadow: var(--shadow);
 }
 
@@ -597,13 +593,8 @@ textarea {
 
 .page-hero-grid {
   display: grid;
-
-  grid-template-columns:
-    0.9fr
-    1.1fr;
-
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   align-items: center;
-
   gap: 75px;
 }
 
@@ -632,14 +623,13 @@ textarea {
 }
 
 .page-hero-image {
+  display: block;
   width: 100%;
-
-  aspect-ratio: 1.45;
-
-  object-fit: cover;
-
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
   border-radius: var(--radius-lg);
-
   box-shadow: var(--shadow);
 }
 
@@ -1021,18 +1011,13 @@ textarea {
   }
 
   .hero-grid,
-  .page-hero-grid {
-    grid-template-columns: 1fr;
-
-    gap: 45px;
-  }
+.page-hero-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 45px;
+}
 
   .hero-content {
     max-width: 760px;
-  }
-
-  .hero-image {
-    aspect-ratio: 16 / 9;
   }
 
   .four-columns {
@@ -1177,10 +1162,6 @@ textarea {
   .page-hero,
   .contact-hero {
     padding-top: 55px;
-  }
-
-  .page-hero-image {
-    aspect-ratio: 4 / 3;
   }
 
   .footer-main {

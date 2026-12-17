@@ -1,0 +1,146 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Politica de confidențialitate | BioWaste"
+  description="Află cum BioWaste colectează, utilizează și protejează datele cu caracter personal."
+>
+  <section class="legal-page">
+    <div class="container legal-content">
+      <span class="section-label">Informații legale</span>
+      <h1>Politica de confidențialitate</h1>
+      <p class="legal-updated">Ultima actualizare: Decembrie 2026</p>
+
+      <p>Prezenta Politică de confidențialitate explică modul în care BIOWASTE S.R.L., cu sediul social în Mun. București, Sector 5, Str. Cpt. Valdemar Lăscărescu nr. 5, înregistrată la Registrul Comerțului sub nr. J2026049863004, Cod Unic de Înregistrare 55427166, e-mail <a href="mailto:colectare@biowaste.ro">colectare@biowaste.ro</a>, telefon <a href="tel:+40777205205">0777 205 205</a> (denumită în continuare „Operatorul” sau „BioWaste”), colectează, utilizează și protejează datele cu caracter personal ale vizitatorilor și clienților săi, în conformitate cu Regulamentul (UE) 2016/679 (GDPR).</p>
+
+      <section class="legal-section">
+        <h2>1. Ce date cu caracter personal colectăm</h2>
+
+        <p>Atunci când ne contactați prin formularul de pe site, prin e-mail (<a href="mailto:colectare@biowaste.ro">colectare@biowaste.ro</a>), telefonic (<a href="tel:+40777205205">0777 205 205</a>) sau prin WhatsApp, putem prelucra următoarele date:</p>
+
+        <ul>
+          <li>Numele și prenumele persoanei de contact;</li>
+          <li>Funcția și denumirea societății / cabinetului medical / unității sanitare pe care o reprezentați;</li>
+          <li>Numărul de telefon și adresa de e-mail;</li>
+          <li>Adresa punctului de lucru pentru care solicitați oferta de colectare a deșeurilor medicale;</li>
+          <li>Date necesare întocmirii contractului și facturării (CUI, număr Registrul Comerțului, cont IBAN, datele reprezentantului legal).</li>
+        </ul>
+      </section>
+
+      <section class="legal-section">
+        <h2>2. Scopul și temeiul legal al prelucrării</h2>
+
+        <p>Prelucrăm datele dumneavoastră exclusiv în următoarele scopuri:</p>
+
+        <ul>
+          <li>Întocmirea și transmiterea ofertelor comerciale solicitate de dumneavoastră (art. 6 alin. 1 lit. b GDPR – demersuri precontractuale);</li>
+          <li>Încheierea și executarea contractelor de prestări servicii de colectare, transport și eliminare a deșeurilor medicale și biologice (art. 6 alin. 1 lit. b GDPR);</li>
+          <li>Îndeplinirea obligațiilor legale privind trasabilitatea deșeurilor periculoase (întocmirea formularelor de expediție/transport Anexa 2 conform HG nr. 1061/2008, raportări către autoritățile de mediu/sanitare) și obligațiilor fiscal-contabile (art. 6 alin. 1 lit. c GDPR).</li>
+        </ul>
+      </section>
+
+      <section class="legal-section">
+        <h2>3. Durata stocării datelor</h2>
+
+        <ul>
+          <li>Datele aferente solicitărilor de ofertă nefinalizate prin contract se păstrează pe o perioadă de maximum 12 luni.</li>
+          <li>Datele aferente contractelor încheiate și documentelor de transport/facturare se păstrează conform termenelor prevăzute de legislația fiscală și de mediu (minimum 5 – 10 ani).</li>
+        </ul>
+      </section>
+
+      <section class="legal-section">
+        <h2>4. Destinatarii datelor</h2>
+
+        <p>BIOWASTE S.R.L. nu vinde și nu închiriază datele dumneavoastră către terți. Datele pot fi transmise doar:</p>
+
+        <ul>
+          <li>Operatorilor autorizați de eliminare finală (incinerare/sterilizare), strict în măsura necesară îndeplinirii obligațiilor legale de trasabilitate a deșeurilor;</li>
+          <li>Furnizorilor de servicii contabile, juridice sau IT care asigură funcționarea activității noastre, în baza unor acorduri de confidențialitate;</li>
+          <li>Autorităților publice (ANAF, Garda Națională de Mediu, Agenția pentru Protecția Mediului, Direcția de Sănătate Publică), la solicitarea legală a acestora.</li>
+        </ul>
+      </section>
+
+      <section class="legal-section">
+        <h2>5. Drepturile dumneavoastră</h2>
+
+        <p>Conform GDPR, beneficiați de: dreptul de acces la date, dreptul la rectificare, dreptul la ștergerea datelor („dreptul de a fi uitat”), dreptul la restricționarea prelucrării, dreptul la opoziție și dreptul de a depune o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP – <a href="https://www.dataprotection.ro">www.dataprotection.ro</a>).</p>
+
+        <p>Pentru exercitarea acestor drepturi, ne puteți scrie oricând la adresa: <a href="mailto:colectare@biowaste.ro">colectare@biowaste.ro</a>.</p>
+      </section>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .legal-page {
+    padding: clamp(40px, 7vw, 80px) 0;
+  }
+
+  .legal-content {
+    max-width: 900px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .legal-content h1 {
+    margin: 0 0 14px;
+    color: var(--red);
+    font-size: clamp(2rem, 5vw, 3.8rem);
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+  }
+
+  .legal-updated {
+    margin: 0 0 30px;
+    color: var(--text-light);
+    font-size: 0.9rem;
+  }
+
+  .legal-section {
+    margin-top: 32px;
+  }
+
+  .legal-section h2 {
+    margin: 0 0 12px;
+    color: var(--red);
+    font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+    line-height: 1.3;
+  }
+
+  .legal-content p,
+  .legal-content li {
+    color: var(--text-light);
+    line-height: 1.75;
+  }
+
+  .legal-content p {
+    margin: 0 0 14px;
+  }
+
+  .legal-content .legal-updated {
+    margin-bottom: 30px;
+  }
+
+  .legal-content ul {
+    margin: 0 0 14px;
+    padding-inline-start: 1.4rem;
+    list-style: disc;
+  }
+
+  .legal-content li {
+    margin-bottom: 8px;
+  }
+
+  .legal-content a {
+    color: var(--red);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  @media (max-width: 760px) {
+    .legal-section {
+      margin-top: 26px;
+    }
+  }
+</style>
